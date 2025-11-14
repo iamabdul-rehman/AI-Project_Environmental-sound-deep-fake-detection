@@ -1,0 +1,9 @@
+numpy
+librosa
+torch
+torchaudio
+scikit-learn
+matplotlib
+soundfile
+tqdm
+pandas
