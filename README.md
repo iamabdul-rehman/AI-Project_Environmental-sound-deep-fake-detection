@@ -61,10 +61,11 @@ selected/
 
 ## ▶️ Usage and Execution
 
-The project involves **three main steps**:  
+The project involves **four main steps**:  
 1. Data Preparation  
 2. Training  
-3. Validation and Plotting  
+3. Validation and Plotting
+4. Testing  
 
 ---
 
@@ -137,6 +138,7 @@ Once you implement `plot_results.py`, it will load `validation_results.npz` to g
 | `test_validation.py` | Loads best model and runs inference on validation set |
 | `model.py` | Defines the `LSTM_Spectrogram` architecture (2-layer Bi-LSTM) |
 | `preprocess.py` | Utilities for loading audio, padding/trimming, and computing Mel spectrograms |
+|`predict_new_data_lstm.py` | To test the model for unseen and unlabeled data |
 | `train_utils.py` | Defines `SpeechDataset` and `collate_fn` for PyTorch data handling |
 | `utils.py` | Utility functions for saving and loading PyTorch model checkpoints |
 | `dataset.py` | Contains general audio utility functions, including dummy data generator |
